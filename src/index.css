@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+.ant-menu-dark .ant-menu-item-selected { background-color: #c0392b !important; }
+.ant-btn-primary { background: #0d1b2a !important; border-color: #0d1b2a !important; }
+.ant-btn-primary:hover { background: #1a3a5c !important; border-color: #1a3a5c !important; }
